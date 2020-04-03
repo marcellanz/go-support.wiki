@@ -2,10 +2,10 @@
 
 | CrdtStreamIn Msg | CrdtStreamOut Msg | |
 | --- | --- | --- |
-| CrdtInit | ; |  |  |
-| CrdtState | { CrdtStreamedMessage }; | |
-| CrdtDelta | { CrdtStreamedMessage }; |
-| Command |  CrdtReply, { CrdtStreamedMessage }; | |
+| CrdtInit | . |  |  |
+| CrdtState | { CrdtStreamedMessage }. | |
+| CrdtDelta | { CrdtStreamedMessage }. |
+| Command |  CrdtReply, { CrdtStreamedMessage }. | |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
