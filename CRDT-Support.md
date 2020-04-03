@@ -11,7 +11,6 @@
 |  |  |  |  |
 
 ```
-CrdtReply = [ CommandId ], { ClientAction } , { CrdtAction }, { Effects }, [ Streamed ]
-
-CrdtStreamedMessage = 
+CrdtReply = [ CommandId ], { ClientAction } , { CrdtStateAction }, { Effects }, [ Streamed ]
+CrdtStreamedMessage = [ CommandId ], { ClientAction } , { Effects }, [ EndStream ]
 ```
